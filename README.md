@@ -1,4 +1,6 @@
-![Mehedi Hasan - Developer Banner](./github-banner.png)
+
+![Mehedi Hasan - Developer Banner](./Mehedi%20Hasan%20Tech%20Profile%20Banner.png)
+
 # 👋 Hi, I'm Mehedi Hasan
 
 ### Software Developer | CSE Graduate | AI & Technology Enthusiast
