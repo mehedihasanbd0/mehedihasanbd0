@@ -1,16 +1,81 @@
-## Hi there 👋
 
-<!--
-**mehedihasanbd0/mehedihasanbd0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Mehedi Hasan
 
-Here are some ideas to get you started:
+### Software Developer | CSE Graduate | AI & Technology Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science & Engineering graduate from Northern University Bangladesh, passionate about building practical technology solutions.
+
+🌱 Exploring Artificial Intelligence, Web Development and Cloud Computing.
+
+🚀 Interested in AI-powered applications, GPS and real-time technologies.
+
+📍 Bangladesh
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 BSc in Computer Science & Engineering
+- 💻 Interested in Software Engineering
+- 🤖 Exploring AI and Machine Learning
+- 🌐 Interested in Web Application Development
+- ☁️ Learning Cloud Technologies
+- 🔭 Interested in building impactful real-world projects
+
+---
+
+## 🛠️ Technologies & Tools
+
+**Programming:** C, C++, Java, Python, JavaScript
+
+**Web & Backend:** HTML, CSS, Web Development
+
+**Database & Cloud:** Supabase, PostgreSQL
+
+**Tools:** Git, GitHub, VS Code, Figma
+
+---
+
+## 🚀 Projects & Ideas
+
+### 🔎 FindMy BD
+AI-powered Lost & Found Intelligent Network concept using GPS, AI and real-time technology.
+
+Status: Project Concept
+
+### 🏡 GeonixProperty
+Real Estate Web Platform focused on property discovery, search and lead management.
+
+Status: Ongoing Project
+
+---
+
+## 🎯 Currently Focusing On
+
+- Software Development
+- Full-Stack Web Development
+- Artificial Intelligence
+- Cloud Computing
+- Real-Time Applications
+- Open Source Contributions
+
+---
+
+## 📊 GitHub Overview
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mehedihasanbd0&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mehedihasanbd0&layout=compact&theme=github_dark&hide_border=true)
+
+---
+
+## 🤝 Connect With Me
+
+- GitHub: [Mehedi Hasan](https://github.com/mehedihasanbd0)
+- Location: Bangladesh
+
+---
+
+### 💡 Building technology today for a better tomorrow.
+
+⭐ Thanks for visiting my profile!
